@@ -7,7 +7,7 @@
 I build **production-focused web and AI systems**, not theoretical demos. My work emphasizes **real usability, performance, and deployability**: Spring Boot backends, LLM-powered applications and deep learning research.
 
 ### 📄 Research & Recognition
-- 📝 **First-author research paper accepted** for publication in the *International Journal of Advances in Engineering Sciences and Applied Mathematics* (2026)
+- 📝 **Co-author research paper accepted** for publication in the *International Journal of Advances in Engineering Sciences and Applied Mathematics* (2026)
 - 🔬 **Facial Emotion Recognition** (IEEE research internship): benchmarked 7 CNN architectures with MediaPipe landmark fusion, reaching **72.88% test accuracy** and **ROC-AUC 0.923**
 - 🏅 **Top 10 Finalist**, Mahindra Tech Innovators Garage (ILP Phase 9)
 - 🇮🇳 **Participant, Smart India Hackathon 2025** (college-level round), Smart Waste Segregation
